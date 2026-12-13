@@ -1,0 +1,12 @@
+# Folder dependensi dan build
+node_modules/
+dist/
+build/
+
+# File rahasia dan log
+.env
+*.log
+*.bat
+
+# File sistem operasi
+.DS_Store
